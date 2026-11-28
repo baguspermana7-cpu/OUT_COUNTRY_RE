@@ -1,6 +1,6 @@
 // Offline after one visit: every file of the app is cached on install. VERSION is a hash of all files,
 // so any change makes a new cache and the old one is deleted on activate.
-const VERSION = '7d1470a92f23'
+const VERSION = '71a0223dd9e1'
 const FILES = [
  "./",
  "assets/apple-touch-icon.png",
@@ -18,6 +18,11 @@ const FILES = [
  "manifest.webmanifest",
  "pindah-abudhabi.html",
  "sw-register.js",
+ "uae/i18n/data.json",
+ "uae/i18n/rules.js",
+ "uae/i18n/ui.json",
+ "uae/i18n/ui2.json",
+ "uae/i18n/ui3.json",
  "uae/signs/301.webp",
  "uae/signs/302.webp",
  "uae/signs/303.webp",
@@ -149,6 +154,8 @@ const FILES = [
  "uae/uae-family-setup.js",
  "uae/uae-family.js",
  "uae/uae-flow.js",
+ "uae/uae-i18n-en.js",
+ "uae/uae-i18n.js",
  "uae/uae-koper-data.js",
  "uae/uae-koper.js",
  "uae/uae-quiz.js",
