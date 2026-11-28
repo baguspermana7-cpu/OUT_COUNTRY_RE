@@ -1,6 +1,6 @@
 // Offline after one visit: every file of the app is cached on install. VERSION is a hash of all files,
 // so any change makes a new cache and the old one is deleted on activate.
-const VERSION = 'e6b548786d49'
+const VERSION = '7fc7c1c33428'
 const FILES = [
  "./",
  "assets/apple-touch-icon.png",
